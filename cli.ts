@@ -647,7 +647,9 @@ In a single message of 50 words or less, restate the problem as you see it throu
         return `${base}
 PHASE: Round 1 — Independent Analysis
 ${round1Ctx ? `HOW EACH MEMBER RESTATED THE PROBLEM:\n${round1Ctx}` : ''}
-You have seen how others restated the problem. Now give your independent analysis. Speak naturally about what you believe matters most. Limit: 250 words. Do not use structured headings.`
+You have seen how others restated the problem. Now give your independent analysis. Speak naturally about what you believe matters most. Limit: 250 words. Do not use structured headings.
+
+[CRITICAL DIRECTIVE: DO NOT REPEAT OR PARROT PREVIOUS STATEMENTS. You must provide absolutely NOVEL insights. Word-for-word repetition of your previous output or your peers' outputs is strictly forbidden. If you agree, build upon it with NEW concepts. Be concise and unique.]`
 
       case 'ROUND_2':
         return `${base}
@@ -655,14 +657,18 @@ PHASE: Round 2 — Cross-Examination
 ROUND 1 ANALYSES FROM ALL MEMBERS:
 ${round1Ctx || 'No analyses available.'}
 ${round2Ctx ? `ROUND 2 RESPONSES FROM EARLIER MEMBERS:\n${round2Ctx}` : ''}
-Respond to the debate. Mention which members you agree or disagree with, by name. Explain what has strengthened or shifted your view. Write naturally as if you are speaking to the group. Limit: 200 words.`
+Respond to the debate. Mention which members you agree or disagree with, by name. Explain what has strengthened or shifted your view. Write naturally as if you are speaking to the group. Limit: 200 words.
+
+[CRITICAL DIRECTIVE: DO NOT REPEAT OR PARROT PREVIOUS STATEMENTS. You must provide absolutely NOVEL insights. Word-for-word repetition of your previous output or your peers' outputs is strictly forbidden. If you agree, build upon it with NEW concepts. Be concise and unique.]`
 
       case 'ROUND_3':
         return `${base}
 PHASE: Round 3 — Final Crystallization
 ALL PREVIOUS OUTPUTS:
 ${round2Ctx || round1Ctx || 'No prior context.'}
-State your final position in a single, natural paragraph. No new arguments — just distill what you believe. Limit: 100 words.`
+State your final position in a single, natural paragraph. No new arguments — just distill what you believe. Limit: 100 words.
+
+[CRITICAL DIRECTIVE: DO NOT REPEAT OR PARROT PREVIOUS STATEMENTS. You must distill your UNIQUE position without echoing what others already said. Be concise and fresh.]`
 
       default:
         return `${base}\nPHASE: ${phase}\nProvide your analysis using your Output Format. Limit: 300 words.`
@@ -1345,7 +1351,9 @@ async function startVanguard(): Promise<void> {
     model: DEEPSEEK_CONFIG.model,
     baseUrl: DEEPSEEK_CONFIG.baseUrl,
     maxTokens: 4096,
-    temperature: 0.7,
+    temperature: 0.85,
+    frequencyPenalty: 0.6,
+    presencePenalty: 0.6,
   };
   const adapter = new DeepSeekAdapter(cfg);
 

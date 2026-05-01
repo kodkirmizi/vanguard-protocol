@@ -18,6 +18,7 @@ export interface DeepSeekConfig {
   maxTokens?: number
   temperature?: number
   topP?: number
+  frequencyPenalty?: number
   presencePenalty?: number
   requestsPerSecond?: number
   maxRetries?: number
@@ -29,6 +30,7 @@ export interface DeepSeekCallOptions {
   maxTokens?: number
   temperature?: number
   topP?: number
+  frequencyPenalty?: number
   presencePenalty?: number
 }
 
@@ -37,9 +39,10 @@ const DEFAULT_CONFIG: Required<DeepSeekConfig> = {
   model: 'deepseek-chat',
   baseUrl: 'https://api.deepseek.com/v1/chat/completions',
   maxTokens: 4096,
-  temperature: 0.7,
+  temperature: 0.85,
   topP: 0.9,
-  presencePenalty: 0,
+  frequencyPenalty: 0.6,
+  presencePenalty: 0.6,
   requestsPerSecond: 5,
   maxRetries: 5,
   retryBaseMs: 1000,
@@ -142,6 +145,7 @@ export class DeepSeekAdapter implements LLMAdapter {
           max_tokens: options?.maxTokens ?? this.config.maxTokens,
           temperature: options?.temperature ?? this.config.temperature,
           top_p: options?.topP ?? this.config.topP,
+          frequency_penalty: options?.frequencyPenalty ?? this.config.frequencyPenalty,
           presence_penalty: options?.presencePenalty ?? this.config.presencePenalty,
         }
 
