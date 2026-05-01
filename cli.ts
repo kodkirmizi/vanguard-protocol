@@ -7,11 +7,7 @@ import 'dotenv/config'
 // cinematic visualizer into a working council deliberation system.
 //
 // Usage:
-//   ./start.sh "Your problem" --mode quick
-//   npx ts-node cli.ts "Your problem" --mode full
-//   npx ts-node cli.ts "Your problem" --duo
-//   npx ts-node cli.ts "Your problem" --triad computation
-//   npx ts-node cli.ts "Your problem" --members ataturk,curie,diogenes
+//   ./start.sh
 
 import { Orchestrator } from './core/Orchestrator'
 import type { LLMAdapter } from './core/Orchestrator'
@@ -767,34 +763,10 @@ function printHelp(): void {
 ${ansiBold('Vanguard Protocol')}
 
 ${dim('Usage:')}
-  npx ts-node cli.ts "Your problem statement" [options]
-
-${dim('Modes:')}
-  --mode full     All 26 personas in 3-round deliberation (default)
-  --mode quick    Auto-selected triad for rapid solving
-  --mode duo      1v1 dialectic between opposing poles
-  --duo           Shortcut for --mode duo
-
-${dim('Panel Selection:')}
-  --members <ids>     Comma-separated persona IDs (ataturk,socrates,da-vinci,...)
-  --triad <keyword>   Predefined triad (strategy, computation, ethics, etc.)
-  --profile <name>    Council profile (strategic-war, innovation-lab, execution-lean)
-
-${dim('Options:')}
-  --model <name>      DeepSeek model (default: deepseek-chat)
-  --verbose, -v       Stream full persona output to terminal
-  --quiet, -q         Minimal output — only final verdict
-  --help, -h          Show this help
-
-${dim('Environment:')}
-  DEEPSEEK_API_KEY    Required — set in .env or via [CONNECT API] from the Main Menu.
+  ./start.sh
 
 ${dim('Examples:')}
-  ./start.sh "How do we scale to 1M users?"
-  npx ts-node cli.ts "Microservices vs monolith?" --mode quick
-  npx ts-node cli.ts "Our pricing strategy" --triad strategy
-  npx ts-node cli.ts "Should we pivot?" --duo --members diogenes,jobs
-  npx ts-node cli.ts "Tech roadmap 2026" --mode full --profile execution-lean
+  ./start.sh
 
 `)
 }

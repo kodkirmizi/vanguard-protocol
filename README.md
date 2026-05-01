@@ -51,7 +51,7 @@ npm install
 
 ### Via start script:
 ```bash
-./start.sh "Your problem statement" --mode full
+./start.sh
 ```
 
 ### Via npm:
@@ -79,43 +79,38 @@ The deliberation follows strict, monitored phases:
 | **DELIBERATION** | Dissent, novelty, and agreement scan |
 | **VERDICT** | Final council synthesis |
 
-### Runtime Modes:
-- `full` — All 13 heavy-hitter personas, 6 phases
-- `quick` — Auto-selected triad, 4 phases
-- `duo` — 1v1 dialectic between opposing poles
-
 ---
 
 ## 👤 Personas
 
-| # | Persona | Domain |
-|---|---|---|
-| 0 | Diogenes of Sinope | radical-honesty |
-| 1 | Sun Tzu | competitive-strategy |
-| 2 | Niccolò Machiavelli | power-dynamics |
-| 3 | Deng Xiaoping | pragmatic-reform |
-| 4 | Miyamoto Musashi | timing-strategy |
-| 5 | Alexander the Great | bold-strategy |
-| 6 | Socrates | assumption-testing |
-| 7 | Linus Torvalds | pragmatic-engineering |
-| 8 | Andrej Karpathy | empirical-ml |
-| 9 | Michio Kaku | theoretical-physics |
-| 10 | John von Neumann | formal-systems |
-| 11 | Marie Curie | empirical-rigor |
-| 12 | Nikola Tesla | visionary-engineering |
-| 13 | Mustafa Kemal Atatürk | institution-building |
-| 14 | Alan Turing | computation-theory |
-| 15 | Marcus Aurelius | stoic-governance |
-| 16 | Confucius | social-harmony |
-| 17 | Bruce Lee | adaptability |
-| 18 | Omar Khayyam | mathematical-poetry |
-| 19 | Budha | mindfulness |
-| 20 | Hypatia of Alexandria | intellectual-integrity |
-| 21 | Leonardo da Vinci | polymathy |
-| 22 | Steve Jobs | design-vision |
-| 23 | Richard Feynman | first-principles |
-| 24 | Ada Lovelace | formal-abstraction |
-| 25 | Hedy Lamarr | cross-domain-invention |
+| # | Persona |
+|---|---|
+| 0 | Diogenes of Sinope |
+| 1 | Sun Tzu |
+| 2 | Niccolò Machiavelli |
+| 3 | Deng Xiaoping |
+| 4 | Miyamoto Musashi |
+| 5 | Alexander the Great |
+| 6 | Socrates |
+| 7 | Linus Torvalds |
+| 8 | Andrej Karpathy |
+| 9 | Michio Kaku |
+| 10 | John von Neumann |
+| 11 | Marie Curie |
+| 12 | Nikola Tesla |
+| 13 | Mustafa Kemal Atatürk |
+| 14 | Alan Turing |
+| 15 | Marcus Aurelius |
+| 16 | Confucius |
+| 17 | Bruce Lee |
+| 18 | Omar Khayyam |
+| 19 | Budha |
+| 20 | Hypatia of Alexandria |
+| 21 | Leonardo da Vinci |
+| 22 | Steve Jobs |
+| 23 | Richard Feynman |
+| 24 | Ada Lovelace |
+| 25 | Hedy Lamarr |
 
 
 ---
