@@ -1,0 +1,7 @@
+export { EventBus } from './EventBus'
+export { Orchestrator } from './Orchestrator'
+export type { LLMAdapter, OrchestratorConfig } from './Orchestrator'
+export { ContextManager } from './ContextManager'
+export { PersonaRegistry } from './PersonaRegistry'
+export type { PersonaConfig, PersonaCategory, TriadDef, PolarityPair, CouncilProfile } from './PersonaRegistry'
+export { CATEGORY_WEIGHTS } from './PersonaRegistry'
